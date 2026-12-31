@@ -4,9 +4,7 @@
 
 <br><br>
 
-<a href="https://rafael-dev.aivalem.com"><img src="svg/botao-site.svg" height="44" alt="Ver o meu site"></a>&nbsp;
-<a href="https://wa.me/5549999224815"><img src="svg/botao-whatsapp.svg" height="44" alt="Falar no WhatsApp"></a>&nbsp;
-<a href="https://instagram.com/rafael.senter"><img src="svg/botao-instagram.svg" height="44" alt="Instagram"></a>
+<a href="https://rafael-dev.aivalem.com"><img src="svg/botao-site.svg" height="44" alt="Ver o meu site"></a>&nbsp;<a href="https://wa.me/5549999224815"><img src="svg/botao-whatsapp.svg" height="44" alt="Falar no WhatsApp"></a>&nbsp;<a href="https://instagram.com/rafael.senter"><img src="svg/botao-instagram.svg" height="44" alt="Instagram"></a>
 
 <br><br><br>
 
