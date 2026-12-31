@@ -295,7 +295,7 @@ if __name__ == "__main__":
     cabecalho("rodando", "O que eu construí", [("SISTEMAS", 0), ("QUE", 0), ("ESTÃO", 1), ("RODANDO.", 1)])
     cabecalho("projetos", "Projetos próprios", [("O", 0), ("QUE", 0), ("EU", 0), ("USO", 1), ("TODO", 1), ("DIA.", 1)])
     cabecalho("metodo", "Como eu trabalho", [("QUATRO", 0), ("PASSOS,", 0), ("SEM", 1), ("MÁGICA.", 1)])
-    for r, n, d in [("Ver o meu site", "site", True), ("Falar no WhatsApp", "whatsapp", False), ("Instagram", "instagram", False)]:
+    for r, n, d in [("Ver o meu site", "site", True), ("Falar no WhatsApp", "whatsapp", False), ("Instagram", "instagram", False), ("LinkedIn", "linkedin", False)]:
         botao(r, n, d)
     for p in sorted(SAIDA.glob("*.svg")):
         print(f"{p.name:24} {p.stat().st_size//1024:>4} KB")
