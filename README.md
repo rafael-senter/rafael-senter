@@ -1,45 +1,57 @@
-<h1>Rafael Senter</h1>
+<div align="center">
 
-**Eu desenvolvo sistemas com IA para empresas, e uso todos eles no meu dia.**
+<img src="svg/capa.svg" width="100%" alt="Rafael Senter: sua empresa rodando sem depender de você para tudo. Sistemas, sites e IA feitos do jeito da sua empresa. Sócio-fundador da Valem.">
 
-Sócio-fundador da [Valem](https://aivalem.com), empresa de software. Também desenvolvo o Doma OS, o sistema interno da equipe da [Doma](https://domagestao.com.br) (não o ERP Doma). Oeste de Santa Catarina, Brasil.
+<br><br>
 
-[Site](https://rafael-dev.aivalem.com) · [Instagram](https://instagram.com/rafael.senter) · [WhatsApp](https://wa.me/5549999224815)
+<a href="https://rafael-dev.aivalem.com"><img src="svg/botao-site.svg" height="44" alt="Ver o meu site"></a>&nbsp;
+<a href="https://wa.me/5549999224815"><img src="svg/botao-whatsapp.svg" height="44" alt="Falar no WhatsApp"></a>&nbsp;
+<a href="https://instagram.com/rafael.senter"><img src="svg/botao-instagram.svg" height="44" alt="Instagram"></a>
 
----
+<br><br><br>
 
-## O que eu construí e está rodando
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="svg/titulo-rodando-escuro.svg">
+  <img src="svg/titulo-rodando-claro.svg" width="100%" alt="O que eu construí: sistemas que estão rodando.">
+</picture>
 
-### Valem Gestão Imobiliária · sócio-fundador
-CRM para imobiliárias com agente de IA no WhatsApp. Atende o cliente a qualquer hora, qualifica antes de oferecer imóvel e marca a visita na agenda do corretor.
-Em produção, versão 0.50. Caixa de entrada única, funil, carteira de imóveis, agenda, equipe e site com assistente de IA.
+<a href="https://aivalem.com"><img src="svg/valem.svg" width="100%" alt="Valem Gestão Imobiliária: CRM para imobiliárias com agente de IA no WhatsApp."></a>
 
-<img src="img/valem-conversa.jpg" alt="Tela do Valem Gestão Imobiliária, com dados de demonstração" width="720">
+<br><br>
 
-<sub>Tela real do sistema, com dados de demonstração. [aivalem.com](https://aivalem.com)</sub>
+<img src="img/valem-conversa.jpg" width="100%" alt="Tela real do Valem Gestão Imobiliária, com dados de demonstração">
+<sub>Tela real do sistema, com dados de demonstração · <a href="https://aivalem.com">aivalem.com</a></sub>
 
-### Doma OS · sistema interno da equipe Doma
-O sistema que a equipe da Doma usa por dentro, mais as automações do dia a dia:
-suporte (com IA que sugere respostas), implantação de clientes, financeiro ligado ao ERP, tarefas internas, marketing,
-produtos para os clientes e integrações com o ERP Doma quando necessário. Em produção, 17 módulos.
+<br><br>
 
-### Projetos próprios
-| Projeto | O que é | Estado |
-|---|---|---|
-| **CUMPRO** | Sistema pessoal de tarefas, agenda e rotinas, ligado à IA por MCP: ela lê o meu dia e propõe mudanças, nada é gravado sem o meu sim. App web instalável e Android. | uso diário |
-| **Kit de sites** | Cria um site completo em um comando: páginas, SEO, dados estruturados, testes no celular e prévia pública. | usado em 3 sites em dez/2026 |
-| **Gestão rural com IA** | Sistema para propriedade rural com agentes de IA para nutrição animal e dúvidas do dia a dia. | em construção |
-| **Plugins para Claude Code** | `/testar` (testes guiados), `/prd` e `/design-system`, e um forjador de regras de negócio. | em uso |
+<a href="https://domagestao.com.br"><img src="svg/doma.svg" width="100%" alt="Doma OS: o sistema interno da equipe Doma. Não é o ERP Doma."></a>
+<sub>Dúvidas sobre o ERP Doma: <a href="https://domagestao.com.br">domagestao.com.br</a></sub>
 
-## Como eu trabalho
-1. **Entender** o processo que mais pesa, com o dono.
-2. **Escrever** o processo e escolher os números que vão mostrar se melhorou.
-3. **Construir** mostrando funcionando a cada etapa.
-4. **Colocar a IA** só no que se repete, com teste e com uma pessoa no que for diferente.
+<br><br><br>
 
-## Ferramentas do dia a dia
-TypeScript · Node.js / NestJS · React · PostgreSQL · GraphQL · RabbitMQ · Docker · Python · IA (Claude, MCP, agentes) · WhatsApp (API oficial e Evolution) · n8n
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="svg/titulo-projetos-escuro.svg">
+  <img src="svg/titulo-projetos-claro.svg" width="100%" alt="Projetos próprios: o que eu uso todo dia.">
+</picture>
 
----
+<img src="svg/projetos.svg" width="100%" alt="CUMPRO, kit de sites, gestão rural com IA e plugins de IA.">
 
-<sub>Conteúdo grátis, passo a passo e com prompt para copiar: [o meu site](https://rafael-dev.aivalem.com/conteudo/)</sub>
+<br><br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="svg/titulo-metodo-escuro.svg">
+  <img src="svg/titulo-metodo-claro.svg" width="100%" alt="Como eu trabalho: quatro passos, sem mágica.">
+</picture>
+
+<img src="svg/metodo.svg" width="100%" alt="Entender, escrever, construir e colocar a IA só no que se repete.">
+
+<br><br>
+
+**Ferramentas do dia a dia**<br>
+TypeScript · Node.js / NestJS · React · PostgreSQL · GraphQL · RabbitMQ · Docker · Python · Claude, MCP e agentes · WhatsApp (API oficial e Evolution) · n8n
+
+<br>
+
+<sub>Conteúdo grátis, passo a passo e com prompt para copiar, no <a href="https://rafael-dev.aivalem.com/conteudo/">meu site</a>.</sub>
+
+</div>
