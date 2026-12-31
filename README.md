@@ -4,7 +4,7 @@
 
 <br><br>
 
-<a href="https://rafael-dev.aivalem.com"><img src="svg/botao-site.svg" height="44" alt="Ver o meu site"></a>&nbsp;<a href="https://wa.me/5549999224815"><img src="svg/botao-whatsapp.svg" height="44" alt="Falar no WhatsApp"></a>&nbsp;<a href="https://instagram.com/rafael.senter"><img src="svg/botao-instagram.svg" height="44" alt="Instagram"></a>
+<a href="https://rafael.valem.site"><img src="svg/botao-site.svg" height="44" alt="Ver o meu site"></a>&nbsp;<a href="https://wa.me/5549999224815"><img src="svg/botao-whatsapp.svg" height="44" alt="Falar no WhatsApp"></a>&nbsp;<a href="https://instagram.com/rafael.senter"><img src="svg/botao-instagram.svg" height="44" alt="Instagram"></a>
 
 <br><br><br>
 
@@ -50,6 +50,6 @@ TypeScript · Node.js / NestJS · React · PostgreSQL · GraphQL · RabbitMQ · 
 
 <br>
 
-<sub>Conteúdo grátis, passo a passo e com prompt para copiar, no <a href="https://rafael-dev.aivalem.com/conteudo/">meu site</a>.</sub>
+<sub>Conteúdo grátis, passo a passo e com prompt para copiar, no <a href="https://rafael.valem.site/conteudo/">meu site</a>.</sub>
 
 </div>
