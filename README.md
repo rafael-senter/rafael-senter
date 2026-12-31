@@ -4,7 +4,7 @@
 
 Sócio-fundador da [Valem](https://aivalem.com), empresa de software. Também desenvolvo o Doma OS, o sistema interno da equipe da [Doma](https://domagestao.com.br) (não o ERP Doma). Oeste de Santa Catarina, Brasil.
 
-[Site](https://rafael.valem.site) · [Instagram](https://instagram.com/rafael.senter) · [WhatsApp](https://wa.me/5549999224815)
+[Site](https://rafael-dev.aivalem.com) · [Instagram](https://instagram.com/rafael.senter) · [WhatsApp](https://wa.me/5549999224815)
 
 ---
 
@@ -42,4 +42,4 @@ TypeScript · Node.js / NestJS · React · PostgreSQL · GraphQL · RabbitMQ · 
 
 ---
 
-<sub>Conteúdo grátis, passo a passo e com prompt para copiar: [rafael.valem.site/conteudo](https://rafael.valem.site/conteudo/)</sub>
+<sub>Conteúdo grátis, passo a passo e com prompt para copiar: [o meu site](https://rafael-dev.aivalem.com/conteudo/)</sub>
